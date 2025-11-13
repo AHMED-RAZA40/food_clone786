@@ -69,82 +69,102 @@
 </div>
 
 <section class="hero-section">
-  <div class="hero-container">
-    <div class="hero-left">
-      <aside class="filters">
-        <h2>Filters</h2>
-        <div class="filter-section">
-          <p class="section-title">Sort by</p>
-          <label><input type="radio" name="sort" checked> Relevance</label>
-          <label><input type="radio" name="sort"> Fastest Delivery</label>
-          <label><input type="radio" name="sort"> Distance</label>
-          <label><input type="radio" name="sort"> Top Rated</label>
+  <div class="hero-left">
+    <aside class="filters">
+      <h2>Filters</h2>
+      <div class="filter-section">
+        <p class="section-title">Sort by</p>
+        <label><input type="radio" name="sort" checked> Relevance</label>
+        <label><input type="radio" name="sort"> Fastest Delivery</label>
+        <label><input type="radio" name="sort"> Distance</label>
+        <label><input type="radio" name="sort"> Top Rated</label>
+      </div>
+      <div class="filter-section">
+        <p class="section-title">Quick Filters</p>
+        <button class="filter-btn">Rating 4+</button>
+        <button class="filter-btn">Super Restaurant</button>
+      </div>
+      <div class="filter-section">
+        <p class="section-title">Offers</p>
+        <label><input type="checkbox"> Free Delivery</label>
+        <label><input type="checkbox"> Accepts Voucher</label>
+        <label><input type="checkbox"> Deals</label>
+      </div>
+      <div class="filter-section">
+        <p class="section-title">Cuisines</p>
+        <div class="search-box">
+          <img src="img/search.png" alt="search_icon">
+          <input type="text" placeholder="Search for cuisines">
         </div>
-        <div class="filter-section">
-          <p class="section-title">Quick Filters</p>
-          <button class="filter-btn">Rating 4+</button>
-          <button class="filter-btn">Super Restaurant</button>
-        </div>
-        <div class="filter-section">
-          <p class="section-title">Offers</p>
-          <label><input type="checkbox"> Free Delivery</label>
-          <label><input type="checkbox"> Accepts Voucher</label>
-          <label><input type="checkbox"> Deals</label>
-        </div>
-        <div class="filter-section">
-          <p class="section-title">Cuisines</p>
-          <div class="search-box">
-            <img src="img/search.png" alt="search_icon">
-            <input type="text" placeholder="Search for cuisines">
+        <div class="cuisine-list">
+          <label><input type="checkbox"> BBQ</label>
+          <label><input type="checkbox"> Beverages</label>
+          <label><input type="checkbox"> Biryani</label>
+          <label><input type="checkbox"> Broast</label>
+          <label><input type="checkbox"> Burgers</label>
+          <label><input type="checkbox"> Cakes & Bakery</label>
+          <label><input type="checkbox"> Chinese</label>
+          <label><input type="checkbox"> Continental</label>
+          <input type="checkbox" id="show-more-toggle" class="show-more-toggle">
+          <div class="more-cuisines">
+            <label><input type="checkbox"> Fast Food</label>
+            <label><input type="checkbox"> Haleem</label>
+            <label><input type="checkbox"> Ice Cream</label>
+            <label><input type="checkbox"> Karahi & Handi</label>
+            <label><input type="checkbox"> Pizza</label>
+            <label><input type="checkbox"> Sandwiches</label>
+            <label><input type="checkbox"> Seafood</label>
+            <label><input type="checkbox"> Steak</label>
           </div>
-          <div class="cuisine-list">
-            <label><input type="checkbox"> BBQ</label>
-            <label><input type="checkbox"> Beverages</label>
-            <label><input type="checkbox"> Biryani</label>
-            <label><input type="checkbox"> Broast</label>
-            <label><input type="checkbox"> Burgers</label>
-            <label><input type="checkbox"> Cakes & Bakery</label>
-            <label><input type="checkbox"> Chinese</label>
-            <label><input type="checkbox"> Continental</label>
-            <input type="checkbox" id="show-more-toggle" class="show-more-toggle">
-            <div class="more-cuisines">
-              <label><input type="checkbox"> Fast Food</label>
-              <label><input type="checkbox"> Haleem</label>
-              <label><input type="checkbox"> Halwa Puri</label>
-              <label><input type="checkbox"> Healthy Food</label>
-              <label><input type="checkbox"> Ice Cream</label>
-              <label><input type="checkbox"> Japanese</label>
-              <label><input type="checkbox"> Karahi & Handi</label>
-              <label><input type="checkbox"> Middle Eastern</label>
-              <label><input type="checkbox"> Nihari</label>
-              <label><input type="checkbox"> Pakistani</label>
-              <label><input type="checkbox"> Paratha</label>
-              <label><input type="checkbox"> Pasta</label>
-              <label><input type="checkbox"> Pizza</label>
-              <label><input type="checkbox"> Pulao</label>
-              <label><input type="checkbox"> Qeema</label>
-              <label><input type="checkbox"> Samosa</label>
-              <label><input type="checkbox"> Sandwiches</label>
-              <label><input type="checkbox"> Savouries</label>
-              <label><input type="checkbox"> Seafood</label>
-              <label><input type="checkbox"> Shawarma</label>
-              <label><input type="checkbox"> Steak</label>
-              <label><input type="checkbox"> Tea & Coffee</label>
-              <label><input type="checkbox"> Thai</label>
-              <label><input type="checkbox"> Vegetarian</label>
-              <label><input type="checkbox"> Western</label>
-              <label><input type="checkbox"> Wraps & Rolls</label>
-            </div>
-            <label for="show-more-toggle" class="show-more-btn"></label>
-          </div>
+          <label for="show-more-toggle" class="show-more-btn"></label>
         </div>
-      </aside>
-    </div>
-  
+      </div>
+    </aside>
+  </div>
 
+  <div class="hero-right">
+   <div class="slider">
+      <div class="slides">
+        <img src="img/deal2.jpg" alt="Banner 1">
+        <img src="img/deal3.jpg" alt="Banner 2">
+        <img src="img/deal2.jpg" alt="Banner 3">
+      </div>
+    </div>
+    <div class="food-container">
+      <div class="food-card">
+        <img src="img/burger.jpg" alt="Burger">
+        <h3>Beef Burger</h3>
+        <p>Rs 450</p>
+      </div>
+      <div class="food-card">
+        <img src="img/pizza.jpg" alt="Pizza">
+        <h3>Cheese Pizza</h3>
+        <p>Rs 900</p>
+      </div>
+      <div class="food-card">
+        <img src="img/sandwich.jpg" alt="Sandwich">
+        <h3>Club Sandwich</h3>
+        <p>Rs 300</p>
+      </div>
+      <div class="food-card">
+        <img src="img/biryani.webp" alt="Biryani">
+        <h3>Chicken Biryani</h3>
+        <p>Rs 250</p>
+      </div>
+      <div class="food-card">
+        <img src="img/pasta.jpg" alt="Pasta">
+        <h3>White Sauce Pasta</h3>
+        <p>Rs 600</p>
+      </div>
+      <div class="food-card">
+        <img src="img/icecream.jpg" alt="Ice Cream">
+        <h3>Chocolate Ice Cream</h3>
+        <p>Rs 200</p>
+      </div>
+    </div>
+  </div>
+  </div>
 </section>
 
 </body>
-</html>
-
 </html>
